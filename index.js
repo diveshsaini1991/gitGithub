@@ -6,9 +6,5 @@ const getname=()=>{
     return name1;
 }
 
-const check=(n)=>{
-    return n>=18;
-}
-
 
 
