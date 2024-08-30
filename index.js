@@ -11,7 +11,7 @@ const check=(n)=>{
 }
 
 const diveshwork=()=>{
-    return "this is divesh work";
+    return "this is divesh work hlo";
 }
 
 const bwork=()=>{
