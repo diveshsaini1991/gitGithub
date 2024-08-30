@@ -15,6 +15,6 @@ const diveshwork=()=>{
 }
 
 const bwork=()=>{
-    return "this is b work";
+    console.log( "this is b work");
 }
 
