@@ -10,5 +10,7 @@ const check=(n)=>{
     return n>=18;
 }
 
-
+const diveshwork=()=>{
+    return "this is new work";
+}
 
