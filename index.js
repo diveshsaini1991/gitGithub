@@ -14,7 +14,7 @@ const diveshwork=()=>{
     return "this is divesh work";
 }
 
-const diveshwork2=()=>{
-    return "this is divesh work 2";
+const bwork=()=>{
+    return "this is b work";
 }
 
