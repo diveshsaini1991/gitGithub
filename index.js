@@ -11,6 +11,10 @@ const check=(n)=>{
 }
 
 const diveshwork=()=>{
-    return "this is new work";
+    return "this is divesh work";
+}
+
+const diveshwork2=()=>{
+    return "this is divesh work 2";
 }
 
